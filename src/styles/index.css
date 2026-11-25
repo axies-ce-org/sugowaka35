@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer components {
+	/* 強調テキスト */
+	.highlight {
+		@apply font-bold text-orange-600;
+	}
+}
+
 @font-face {
 	font-family: 'Noto Sans JP';
 	src: url('/assets/fonts/NotoSansCJKjp-Bold.woff2') format('woff2');
@@ -55,7 +62,7 @@
 	}
 
 	h5 {
-		@apply font-bold text-orange-600 text-3.75/normal md:text-base;
+		@apply highlight text-3.75/normal md:text-base;
 	}
 
 	dd {
