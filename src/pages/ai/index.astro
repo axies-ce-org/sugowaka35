@@ -8,7 +8,7 @@ import Annotation from '../../components/Annotation.astro';
 ---
 
 <Page
-  chapterNum={1}
+  chapterNum={3}
   title="生成AIと著作権"
   description="当ウェブサイトは、主に教育機関で授業をされている先生を対象に著作権について説明しています。このページでは著作権の基礎や著作物、著作者等について解説しています。"
 >
@@ -26,7 +26,7 @@ import Annotation from '../../components/Annotation.astro';
     <Point hasNoTag title="生成AI">
       <p>文章、画像、音楽などを新たに生成する人工知能。</p>
     </Point>
-    <Point num={1} id="ai1" isMemo>
+    <Point num={1} id="ai1-1" isMemo>
       <p>文化庁「AIと著作権に関する考え方について」</p>
       <a
         href="https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf"
@@ -60,14 +60,14 @@ import Annotation from '../../components/Annotation.astro';
       <Bubble speaker="隅木" feLevel="2">
         人間が創作したと言えない場合には著作物とは言えません。<br
         />道具としてAIを使って、入力する人が創作的寄与を加えたと言える場合には、その部分についてAI
-        利用者の著作物になりうるとされています<Annotation num={2} /><br
+        利用者の著作物になりうるとされています<Annotation num={2} />。<br
         />どこまでが「創作的寄与」にあたるかは、指示の詳しさの程度、分量や、出力結果を確認しながら指示、入力を修正しつつ試行錯誤を繰り返す、複数の生成物からの選択を行うというようなことから、ケースバイケースで判断されます。
       </Bubble>
     </SpeechBubbles>
     <Point hasNoTag title="プロンプト">
       <p>生成AIに対して指示や質問を入力する文章。</p>
     </Point>
-    <Point num={2} id="ai2" isMemo>
+    <Point num={2} id="ai1-2" isMemo>
       <p>
         米国や中国では、AI生成物の著作物性が争われた裁判例がすでにありますが、日本ではまだこの点が正面から争点となって判断された裁判例がありま
         せん（2026年9月現在）。
@@ -84,9 +84,9 @@ import Annotation from '../../components/Annotation.astro';
     <Point>
       <p>AIは著作者になれない。単純なプロンプトによる生成物には、通常、AI利用者の著作権は生じない。</p>
     </Point>
-    <img src="/assets/images/1-1-1.png" alt="" width="1446" height="898" />
+    <img src="/assets/images/ai-1.png" alt="" width="1740" height="740" />
     <p>
-      なお、生成AIが既存の著作物によく似たものを作ってしまった場合、それはAI利用者による既存の著作物の「複製又は翻案」と扱われることがあります。詳しくは次のSectionで説明します。
+      なお、生成AIが既存の著作物によく似たものを作ってしまった場合、それはAI利用者による既存の著作物の「複製又は翻案」と扱われることがあります。詳しくは次のsectionで説明します。
     </p>
   </Section>
 </Page>
