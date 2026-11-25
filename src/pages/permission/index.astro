@@ -57,31 +57,35 @@ import Page from '../../templates/Page.astro';
     <h4>Step2：窓口がないかを調べる</h4>
     <p>著作権の利用許諾については、窓口を設けているところが多数あります。</p>
     <p>
-      まず文化庁の「著作物の正しい利用方法」のページを見て、窓口がないか調べてみましょう<Annotation num={1} />。
+      まず文化庁の「著作権に関するお問い合わせ先」のページを見て、窓口がないか調べてみましょう<Annotation num={1} />。
     </p>
     <p>
       例えば、音楽の著作権は集中管理団体であるJASRACやNexToneが管理している場合が多いのですが、そうでないこともあります。
     </p>
     <p>
-      そこで、まずはJASRACの作品ベータベース検索サービスで、利用したい楽曲があるか検索してみましょう<Annotation num={2} />。もしJASRACで検索して見つからない場合は、NexToneの作品検索データベースで調べてみましょう<Annotation num={3} />。
+      そこで、まずはJASRACの作品データベース検索サービスで、利用したい楽曲があるか検索してみましょう<Annotation
+        num={2}
+      />。もしJASRACで検索して見つからない場合は、NexToneの作品検索データベースで調べてみましょう<Annotation
+        num={3}
+      />。
     </p>
     <p>
       例えば、Official髭男dismの楽曲はデータベースで検索するとJASRACではなく、NexToneが管理していることがわかります。この場合はNexToneに許諾を申請することになります。
     </p>
     <Point isMemo num={1} id="c4s1_1">
       <p>
-        文化庁「著作物の正しい利用方法」<a
-          href="https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/gaiyo/riyohoho.html"
+        文化庁「著作権に関するお問い合わせ先」<a
+          href="https://www.bunka.go.jp/seisaku/chosakuken/93726502.html"
           target="_blank"
           class="block"
         >
-          https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/gaiyo/riyohoho.html
+          https://www.bunka.go.jp/seisaku/chosakuken/93726502.html
         </a>
       </p>
     </Point>
     <Point isMemo num={2} id="c4s1_2">
       <p>
-        JASRAC作品ベータベース検索サービス「J-WID」<a
+        JASRAC作品データベース検索サービス「J-WID」<a
           href="https://www2.jasrac.or.jp/eJwid/"
           target="_blank"
           class="block"
@@ -100,7 +104,9 @@ import Page from '../../templates/Page.astro';
 
     <h4>Step3：許諾依頼をする</h4>
     <p>
-      窓口がある場合には、窓口から利用許諾申請をしましょう。窓口は、Webフォームになっているところも多いです。費用がかかることがあるので、料金は確認しましょう。JASRACやNexToneは使用料計算シミュレーションができます<Annotation num={4} /><Annotation num={5} />。
+      窓口がある場合には、窓口から利用許諾申請をしましょう。窓口は、Webフォームになっているところも多いです。費用がかかることがあるので、料金は確認しましょう。JASRACやNexToneは使用料計算シミュレーションができます<Annotation
+        num={4}
+      /><Annotation num={5} />。
     </p>
     <Point isMemo num={4} id="c4s1_4">
       <p>
@@ -154,13 +160,14 @@ import Page from '../../templates/Page.astro';
     <h4 id="ref5">Step4：著作権者がわからない場合</h4>
     <p>一生懸命調べたのだけれど、どうしても著作権者が誰なのかわからないこともあります。</p>
     <p>
-      著作権法では、文化庁長官の裁定を受け、かつ、補償金を払って、その著作物を利用できる規定（著作権者不明等の場合の裁定制度）があります（67条）。著作隣接権者が不明の場合も、同じく裁定制度の対象になっています<Annotation num={6} />。
+      著作権法では、文化庁長官の裁定を受け、かつ、補償金を払って、その著作物を利用できる規定（著作権者不明等の場合の裁定制度）があります（67条）。著作隣接権者が不明の場合も、同じく裁定制度の対象になっています<Annotation
+        num={6}
+      />。
     </p>
     <p>
-      著作権者不明の著作物を「オーファンワークス」と言います<Annotation num={7} />。権利者団体等で構成されたオーファンワークス実証事業実行委員会が、「著作権者不明等著作物裁定申請書作成ガイド」を公開しているので参照してください。
-    </p>
-    <p>
-      申請には、権利者捜し広告掲載費用（通常8,250円）と裁定申請手数料（通常6,900円）に加え、裁定補償金額が必要です。補償金の金額については、文化庁の裁定補償金金額シミュレーションシステムがありますので、参考にしてください<Annotation num={8} />。
+      申請には、権利者捜し広告掲載費用（通常8,250円）と裁定申請手数料（通常6,900円）に加え、裁定補償金額が必要です。補償金の金額については、文化庁の裁定補償金金額シミュレーションシステムがありますので、参考にしてください<Annotation
+        num={8}
+      />。
     </p>
     <p>
       また、2026年度からは新しく未管理著作物裁定制度（著作権法67条の3）が新設されました。この裁定制度は、公表され、
@@ -168,26 +175,6 @@ import Page from '../../templates/Page.astro';
       著作物の著作権者等の意思が確認できない間の時限的な利用のみを認める制度です<Annotation num={9} />。
     </p>
     <Point isMemo num={6} id="c4s1_6"><p>著作権法67条1項・103条</p></Point>
-    <Point isMemo num={7} id="c4s1_7">
-      <p>
-        オーファンワークス<br />実証事業実行委員会<a
-          href="https://jrrc.or.jp/orphanworks/about/committee/"
-          target="_blank"
-          class="block"
-        >
-          https://jrrc.or.jp/orphanworks/about/committee/
-        </a>
-      </p>
-      <p class="mt-3">
-        著作権者不明等著作物裁定申請書作成ガイド<a
-          href="https://jrrc.or.jp/orphanworks/about/saitei_guide2021/"
-          target="_blank"
-          class="block"
-        >
-          https://jrrc.or.jp/orphanworks/about/saitei_guide2021/
-        </a>
-      </p>
-    </Point>
     <Point isMemo num={8} id="c4s1_9">
       <p>
         文化庁「著作権者不明の場合の裁定補償金金額シミュレーションシステム」<a
