@@ -1,0 +1,92 @@
+---
+import Section from '../../../components/Section.astro';
+import Point from '../../../components/Point.astro';
+import SpeechBubbles from '../../../components/SpeechBubbles.astro';
+import Bubble from '../../../components/Bubble.astro';
+import Page from '../../../templates/Page.astro';
+import Annotation from '../../../components/Annotation.astro';
+---
+
+<Page
+  chapterNum={3}
+  title="生成AIと著作権"
+  description="当ウェブサイトは、主に教育機関で授業をされている先生を対象に著作権について説明しています。このページでは著作権の基礎や著作物、著作者等について解説しています。"
+>
+  <Section
+    number="01"
+    title="AI生成物の著作権"
+    description="このsectionでは、生成AIで作ったもの（AI生成物）に著作権があるのかどうかを説明します。"
+  >
+    <h3>AI生成物の著作権</h3>
+    <p>
+      2024年、文化庁は生成AIと著作権の関係を整理した文書「AIと著作権に関する考え方について」を公表しました<Annotation
+        num={1}
+      />。この本でも、この考え方をもとに説明します。
+    </p>
+    <Point hasNoTag title="生成AI">
+      <p>文章、画像、音楽などを新たに生成する人工知能。</p>
+    </Point>
+    <Point num={1} id="ai1-1" isMemo>
+      <p>文化庁「AIと著作権に関する考え方について」</p>
+      <a
+        href="https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf"
+        target="_blank"
+        class="block">https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf</a
+      >
+    </Point>
+    <SpeechBubbles>
+      <Bubble speaker="大院" feLevel="1">
+        生成 AIでこんなイラストを作ったぞ。<br
+        />「大学教授が講義室で授業しているところ。教授は男性でめがねはかけてない、髪型はセンター分けだ」と入力した。<br
+        />これ、おれの作品ってことでいいんだよな？
+      </Bubble>
+      <Bubble speaker="小中" feLevel="3">AIが自動で描いたなら、大院先生が作ったとは言えないんじゃ……。</Bubble>
+      <Bubble speaker="隅木" feLevel="2">
+        単純なプロンプトを入力しただけで生成された場合、基本的にはその入力をした人には著作権が生じないと考えられています。
+      </Bubble>
+      <Bubble speaker="大院" feLevel="2">さっきくらいの文章でも、「単純なプロンプト」になるのか。</Bubble>
+      <Bubble speaker="隅木" feLevel="2">
+        はい。実際にさきほどのプロンプトでどんなものが出てくるのか、大院先生はあらかじめ想定できてないですよね？
+      </Bubble>
+      <Bubble speaker="大院" feLevel="2">そうだな。こんなん出てきた、という感じだ。</Bubble>
+      <Bubble speaker="隅木" feLevel="2">
+        その場合は、少なくとも人による創作意図も創作的寄与もなく、大院先生がAIを道具として使用したとは言えないと考えられます。よって、生成物は「思想又は感情を創作的に表現したもの」には当たらないので、大院先生は著作者にはなれません。
+      </Bubble>
+      <Bubble speaker="小中" feLevel="2">じゃあ、この場合は、生成AIが著作者になるのですか？</Bubble>
+      <Bubble speaker="隅木" feLevel="2">
+        著作者は人間である必要があるのです。<br />なので AIそのものは「著作者」にはなれません。
+      </Bubble>
+      <Bubble speaker="小中" feLevel="2">では、生成AIで出力したら、だいたい著作物になり得ないのですか？</Bubble>
+      <Bubble speaker="隅木" feLevel="2">
+        人間が創作したと言えない場合には著作物とは言えません。<br
+        />道具としてAIを使って、入力する人が創作的寄与を加えたと言える場合には、その部分についてAI
+        利用者の著作物になりうるとされています<Annotation num={2} />。<br
+        />どこまでが「創作的寄与」にあたるかは、指示の詳しさの程度、分量や、出力結果を確認しながら指示、入力を修正しつつ試行錯誤を繰り返す、複数の生成物からの選択を行うというようなことから、ケースバイケースで判断されます。
+      </Bubble>
+    </SpeechBubbles>
+    <Point hasNoTag title="プロンプト">
+      <p>生成AIに対して指示や質問を入力する文章。</p>
+    </Point>
+    <Point num={2} id="ai1-2" isMemo>
+      <p>
+        米国や中国では、AI生成物の著作物性が争われた裁判例がすでにありますが、日本ではまだこの点が正面から争点となって判断された裁判例がありま
+        せん（2026年9月現在）。
+      </p>
+      <ul class="mt-3">
+        <li>【米国】Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)（AI単独生成物の著作者性を否定）</li><li
+          class="mt-2"
+        >
+          【中国】北京互联网法院 (2023) 京 0491 民初 11279 号（通称「春風が優しさを運ぶ（春風送来了温柔）」事件。<br
+          />原告が構想から画像の選定に至る全過程で知的寄与を行ったとして、AI生成画像の著作物性を肯定
+        </li>
+      </ul>
+    </Point>
+    <Point>
+      <p>AIは著作者になれない。単純なプロンプトによる生成物には、通常、AI利用者の著作権は生じない。</p>
+    </Point>
+    <img src="/assets/images/ai-1.png" alt="" width="1740" height="740" />
+    <p>
+      なお、生成AIが既存の著作物によく似たものを作ってしまった場合、それはAI利用者による既存の著作物の「複製又は翻案」と扱われることがあります。詳しくは次のsectionで説明します。
+    </p>
+  </Section>
+</Page>

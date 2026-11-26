@@ -26,17 +26,12 @@ const { sidebar, isEN } = Astro.props;
     )}
   >
     <ul class="text-stone-800 md:flex md:flex-col">
+      <MenuItem isEN={isEN} href="/introduction/" titleEN="Introduction" titleJP="はじめに" />
       <MenuItem
         isEN={isEN}
-        href='/introduction/'
-        titleEN='Introduction'
-        titleJP='はじめに'
-      />
-      <MenuItem
-        isEN={isEN}
-        href='/basis/'
-        titleEN='Introduction'
-        titleJP='著作権の基礎'
+        href="/basis/"
+        titleEN="Introduction"
+        titleJP="著作権の基礎"
         submenu={[
           {
             titleEN: 'What is the Copyright Act?',
@@ -62,9 +57,9 @@ const { sidebar, isEN } = Astro.props;
       />
       <MenuItem
         isEN={isEN}
-        href='/copyright/'
-        titleEN='Copyright in Classes'
-        titleJP='授業における著作権'
+        href="/copyright/"
+        titleEN="Copyright in Classes"
+        titleJP="授業における著作権"
         submenu={[
           {
             titleEN: 'Classes and copyrighted works',
@@ -90,9 +85,32 @@ const { sidebar, isEN } = Astro.props;
       />
       <MenuItem
         isEN={isEN}
-        href='/use/'
-        titleEN='Q&A on the Use of Copyrighted Works in the Classroom'
-        titleJP='授業における著作物利用Q&A'
+        href="/ai/"
+        titleEN="Generative AI and Copyright"
+        titleJP="生成AIと著作権"
+        submenu={[
+          {
+            titleEN: 'Copyright in AI-Generated Content',
+            titleJP: 'AI生成物の著作権',
+            href: '/ai/',
+          },
+          {
+            titleEN: 'Use of AI-Generated Content',
+            titleJP: 'AI生成物の利用',
+            href: '/ai02/',
+          },
+          {
+            titleEN: "Inputting Others' Copyrighted Works into Generative AI",
+            titleJP: '生成AIへの他者著作物の入力',
+            href: '/ai03/',
+          },
+        ]}
+      />
+      <MenuItem
+        isEN={isEN}
+        href="/use/"
+        titleEN="Q&A on the Use of Copyrighted Works in the Classroom"
+        titleJP="授業における著作物利用Q&A"
         submenu={[
           {
             titleEN: 'Q&A on the Use of Copyrighted Works in the Classroom',
@@ -103,9 +121,9 @@ const { sidebar, isEN } = Astro.props;
       />
       <MenuItem
         isEN={isEN}
-        href='/permission/'
-        titleEN='How to Obtain Permission'
-        titleJP='許諾の取り方'
+        href="/permission/"
+        titleEN="How to Obtain Permission"
+        titleJP="許諾の取り方"
         submenu={[
           {
             titleEN: 'How to obtain permission for use',
@@ -114,12 +132,12 @@ const { sidebar, isEN } = Astro.props;
           },
         ]}
       />
-      <MenuItem isEN={isEN} href='/quiz/' titleEN='Quiz' titleJP='著作権クイズ' />
-      <MenuItem isEN={isEN} href='/references/' titleEN='References' titleJP='資料集' className="mt-2" isSmall />
-      <MenuItem isEN={isEN} href='/index/' titleEN='Index' titleJP='索引' isSmall />
-      <MenuItem isEN={isEN} href='/team/' titleEN='Production Team' titleJP='制作チーム紹介' isSmall />
-      <MenuItem isEN={isEN} href='/afterwords/' titleEN='This Project' titleJP='おわりに' isSmall />
-      <MenuItem isEN={isEN} href='/license/' titleEN='License' titleJP='ライセンス' isSmall />
+      <MenuItem isEN={isEN} href="/quiz/" titleEN="Quiz" titleJP="著作権クイズ" />
+      <MenuItem isEN={isEN} href="/references/" titleEN="References" titleJP="資料集" className="mt-2" isSmall />
+      <MenuItem isEN={isEN} href="/index/" titleEN="Index" titleJP="索引" isSmall />
+      <MenuItem isEN={isEN} href="/team/" titleEN="Production Team" titleJP="制作チーム紹介" isSmall />
+      <MenuItem isEN={isEN} href="/afterwords/" titleEN="This Project" titleJP="おわりに" isSmall />
+      <MenuItem isEN={isEN} href="/license/" titleEN="License" titleJP="ライセンス" isSmall />
     </ul>
   </nav>
 </div>
