@@ -19,20 +19,24 @@ import Annotation from '../../components/Annotation.astro';
   >
     <h3>AI生成物の著作権</h3>
     <p>
-      2024年、文化庁は生成AIと著作権の関係を整理した文書「AIと著作権に関する考え方について」を公表しました<Annotation
+      2024年、文化庁は<Annotation
+        word="生成AI"
+      />と著作権の関係を整理した文書「AIと著作権に関する考え方について」を公表しました<Annotation
         num={1}
       />。この本でも、この考え方をもとに説明します。
     </p>
-    <Point hasNoTag title="生成AI">
+    <Point hasNoTag word="生成AI">
       <p>文章、画像、音楽などを新たに生成する人工知能。</p>
     </Point>
     <Point num={1} id="ai1-1" isMemo>
-      <p>文化庁「AIと著作権に関する考え方について」</p>
-      <a
-        href="https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf"
-        target="_blank"
-        class="block">https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf</a
-      >
+      <p>
+        文化庁「AIと著作権に関する考え方について」
+        <a
+          href="https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf"
+          target="_blank"
+          class="block">https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf</a
+        >
+      </p>
     </Point>
     <SpeechBubbles>
       <Bubble speaker="大院" feLevel="1">
@@ -42,7 +46,9 @@ import Annotation from '../../components/Annotation.astro';
       </Bubble>
       <Bubble speaker="小中" feLevel="3">AIが自動で描いたなら、大院先生が作ったとは言えないんじゃ……。</Bubble>
       <Bubble speaker="隅木" feLevel="2">
-        単純なプロンプトを入力しただけで生成された場合、基本的にはその入力をした人には著作権が生じないと考えられています。
+        単純な<Annotation
+          word="プロンプト"
+        />を入力しただけで生成された場合、基本的にはその入力をした人には著作権が生じないと考えられています。
       </Bubble>
       <Bubble speaker="大院" feLevel="2">さっきくらいの文章でも、「単純なプロンプト」になるのか。</Bubble>
       <Bubble speaker="隅木" feLevel="2">
@@ -64,7 +70,10 @@ import Annotation from '../../components/Annotation.astro';
         />どこまでが「創作的寄与」にあたるかは、指示の詳しさの程度、分量や、出力結果を確認しながら指示、入力を修正しつつ試行錯誤を繰り返す、複数の生成物からの選択を行うというようなことから、ケースバイケースで判断されます。
       </Bubble>
     </SpeechBubbles>
-    <Point hasNoTag title="プロンプト">
+    <Point>
+      <p>AIは著作者になれない。単純なプロンプトによる生成物には、通常、AI利用者の著作権は生じない。</p>
+    </Point>
+    <Point hasNoTag word="プロンプト">
       <p>生成AIに対して指示や質問を入力する文章。</p>
     </Point>
     <Point num={2} id="ai1-2" isMemo>
@@ -72,7 +81,7 @@ import Annotation from '../../components/Annotation.astro';
         米国や中国では、AI生成物の著作物性が争われた裁判例がすでにありますが、日本ではまだこの点が正面から争点となって判断された裁判例がありま
         せん（2026年9月現在）。
       </p>
-      <ul class="mt-3">
+      <ul>
         <li>【米国】Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)（AI単独生成物の著作者性を否定）</li><li
           class="mt-2"
         >
@@ -80,9 +89,6 @@ import Annotation from '../../components/Annotation.astro';
           />原告が構想から画像の選定に至る全過程で知的寄与を行ったとして、AI生成画像の著作物性を肯定
         </li>
       </ul>
-    </Point>
-    <Point>
-      <p>AIは著作者になれない。単純なプロンプトによる生成物には、通常、AI利用者の著作権は生じない。</p>
     </Point>
     <img src="/assets/images/ai-1.png" alt="" width="1740" height="740" />
     <p>

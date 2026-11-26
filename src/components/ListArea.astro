@@ -1,11 +1,23 @@
 ---
+import ListGroup from './ListGroup.astro';
+
 type Props = {
   id?: string;
+  /** 指定するとリストの見出しを表示する。見出しが複数ある場合は ListGroup を並べる */
+  title?: string;
 };
 
-const { id } = Astro.props;
+const { id, title } = Astro.props;
 ---
 
-<div id={id} class="list-area grid gap-3 border-y border-orange-500 py-4 md:gap-6 md:py-6">
-  <slot />
+<div id={id} class="list-area grid gap-3 border-y border-orange-500 py-4 md:gap-6 md:py-6 [&_ul_ul]:mb-2">
+  {
+    title ? (
+      <ListGroup title={title}>
+        <slot />
+      </ListGroup>
+    ) : (
+      <slot />
+    )
+  }
 </div>

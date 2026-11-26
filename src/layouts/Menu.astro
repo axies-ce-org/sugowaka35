@@ -133,7 +133,14 @@ const { sidebar, isEN } = Astro.props;
         ]}
       />
       <MenuItem isEN={isEN} href="/quiz/" titleEN="Quiz" titleJP="著作権クイズ" />
-      <MenuItem isEN={isEN} href="/references/" titleEN="References" titleJP="資料集" className="mt-2" isSmall />
+      <MenuItem
+        isEN={isEN}
+        href="/references/"
+        titleEN="References"
+        titleJP="著作権を知るための資料集"
+        className="mt-2"
+        isSmall
+      />
       <MenuItem isEN={isEN} href="/index/" titleEN="Index" titleJP="索引" isSmall />
       <MenuItem isEN={isEN} href="/team/" titleEN="Production Team" titleJP="制作チーム紹介" isSmall />
       <MenuItem isEN={isEN} href="/afterwords/" titleEN="This Project" titleJP="おわりに" isSmall />

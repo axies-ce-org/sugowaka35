@@ -4,6 +4,7 @@ import Point from '../../components/Point.astro';
 import SpeechBubbles from '../../components/SpeechBubbles.astro';
 import Bubble from '../../components/Bubble.astro';
 import ListArea from '../../components/ListArea.astro';
+import ListGroup from '../../components/ListGroup.astro';
 import Annotation from '../../components/Annotation.astro';
 import ImgCaption from '../../components/ImgCaption.astro';
 import Page from '../../templates/Page.astro';
@@ -272,9 +273,9 @@ import Page from '../../templates/Page.astro';
       著作物等を「伝達する者」に付与される権利として著作隣接権があります（89条）。著作権と同様に実演、音の固定、放送、有線放送を行った時点で自動的に付与され、登録は不要です（89条5項、101条1項）。
     </p>
     <Point><p>著作隣接権は、著作物の伝達に重要な役割を果たす者を保護する権利</p></Point>
-    <p>著作隣接権者としては、以下のような人たちがいます。</p>
     <p>
-      それぞれどのような権利があるか、文化庁のテキストなどをご参照ください<Annotation num={10} />。
+      著作隣接権者としては、以下のような人たちがいます。<br
+      />それぞれどのような権利があるか、文化庁のテキストなどをご参照ください<Annotation num={10} />。
     </p>
     <ListArea>
       <ul>
@@ -311,18 +312,21 @@ import Page from '../../templates/Page.astro';
     <h3 id="ref23">保護期間</h3>
     <p>著作権は永遠に存続するのではなく、保護される期間が決まっています。</p>
     <ListArea>
-      <p>著作権</p>
-      <ul>
-        <li>著作物の創作時から著作者の死後70年（51条）</li>
-        <li>無名、変名、団体名義の著作物、映画の著作物は、著作物の公表時から70年（52条1項、53条1項、54条1項）</li>
-      </ul>
-
-      <p>著作隣接権</p>
-      <ul>
-        <li>実演は、実演時から70年（101条1項1号、同条2項1号）</li>
-        <li>レコードは、音の固定（録音）時から発行後70年（101条2項2号）</li>
-        <li>放送・有線放送は、放送時から50年（101条2項3号、4号）</li>
-      </ul>
+      <ListGroup title="著作権">
+        <ul>
+          <li>著作物の創作時から著作者の死後70年（51条）</li>
+          <li>
+            無名、変名、団体名義の著作物、映画の著作物は、著作物の公表時から70年<br />（52条1項、53条1項、54条1項）
+          </li>
+        </ul>
+      </ListGroup>
+      <ListGroup title="著作隣接権">
+        <ul>
+          <li>実演は、実演時から70年（101条1項1号、同条2項1号）</li>
+          <li>レコードは、音の固定（録音）時から発行後70年（101条2項2号）</li>
+          <li>放送・有線放送は、放送時から50年（101条2項3号、4号）</li>
+        </ul>
+      </ListGroup>
     </ListArea>
     <Point isColumn title="戦時加算制度">
       <p>
@@ -350,7 +354,9 @@ import Page from '../../templates/Page.astro';
       </Bubble>
       <Bubble speaker="小中" feLevel="4">ちょ、長官に……</Bubble>
       <Bubble speaker="隅木" feLevel="2">
-        もちろん決まった手続があるので、長官に直談判しに行くわけではありませんよ。詳しくは5章で説明します。
+        もちろん決まった手続があるので、長官に直談判しに行くわけではありませんよ。詳しくは5章（裁定制度の説明は <a
+          href="/permission/#ref5">Step4</a
+        > ）で説明します。
       </Bubble>
     </SpeechBubbles>
     <Point><p>保護期間は、基本的に著作物の創作時から著作者の死後70年まで</p></Point>
@@ -418,9 +424,9 @@ import Page from '../../templates/Page.astro';
     </p>
 
     <h4 id="ref39">利用条件を確認する</h4>
-    <p>最近、いろいろなところでお目にかかるイラストに「いらすとや」さんがあります。</p>
     <p>
-      「いらすとや」さんのホームページにいくと「ご利用について」と書かれているページがあるので、確認してみましょう<Annotation
+      最近、いろいろなところでお目にかかるイラストに「いらすとや」さんがあります。<br
+      />「いらすとや」さんのホームページにいくと「ご利用について」と書かれているページがあるので、確認してみましょう<Annotation
         num={13}
       />。
     </p>
@@ -442,16 +448,13 @@ import Page from '../../templates/Page.astro';
       />。すでに表示されているクレジット表記を消して利用することは、契約違反や権利侵害となる可能性がありますので、注意しましょう。
     </p>
     <Point isMemo num={13} id="c4_16">
+      <p class="font-semibold">いらすとや</p>
       <p>
-        いらすとや<br />「ご利用について」<a
-          href="https://www.irasutoya.com/p/terms.html"
-          target="_blank"
-          class="block"
-        >
+        「ご利用について」<a href="https://www.irasutoya.com/p/terms.html" target="_blank" class="block">
           https://www.irasutoya.com/p/terms.html
         </a>
       </p>
-      <p class="mt-3">
+      <p>
         「よくあるご質問」<a href="https://www.irasutoya.com/p/faq.html" target="_blank" class="block">
           https://www.irasutoya.com/p/faq.html
         </a>
@@ -459,7 +462,8 @@ import Page from '../../templates/Page.astro';
     </Point>
     <Point isMemo num={14} id="c4_17">
       <p>
-        Google Maps, Google Earth, and Street View<br />「General guidelines」<a
+        Google Maps, Google Earth, and Street View「General guidelines」
+        <a
           href="https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
           target="_blank"
           class="block"
@@ -586,8 +590,7 @@ import Page from '../../templates/Page.astro';
     <p>
       権利制限規定はたくさんありますが、本ウェブサイトを読んでくださってるみなさんに関係ありそうな規定をいくつか以下にあげます。これらにあてはまる場合には、著作権者の許諾がなくても利用できます。
     </p>
-    <ListArea id="ref18">
-      <p>私的使用のための複製（30条）</p>
+    <ListArea id="ref18" title="私的使用のための複製（30条）">
       <ul>
         <li>自分や家庭内その他これに準ずる限られた範囲内で使うためだけに自分で複製するのはOK</li>
         <li>映画館などでの映画の盗撮は、自分しか観ないとしてもNG（映画盗撮防止法4条1項）</li>
@@ -637,16 +640,14 @@ import Page from '../../templates/Page.astro';
     <Point isMemo num={21} id="s4_23">
       <p>知財高判平成26年10月22日判時2246号92頁〔自炊代行事件〕</p>
     </Point>
-    <ListArea id="ref37">
-      <p>付随対象著作物の利用（30条の2）</p>
+    <ListArea id="ref37" title="付随対象著作物の利用（30条の2）">
       <ul>
         <li>写真や動画を撮った時に付随して著作物が軽微な構成部分として写ってしまうのはOK</li>
         <li>付随して写ってしまった写真や動画を正当な範囲内で公衆送信OK</li>
         <li>でも著作権者の利益を不当に害する場合はNG</li>
       </ul>
     </ListArea>
-    <ListArea id="ref34">
-      <p>図書館等における複製（31条）</p>
+    <ListArea id="ref34" title="図書館等における複製（31条）">
       <ul>
         <li>
           図書館は、営利を目的としない事業として、次の場合に図書館資料の著作物を複製できる
@@ -664,7 +665,7 @@ import Page from '../../templates/Page.astro';
         <p>
           「一部分」については原則として著作物の「半分まで」と解されています。国立国会図書館の運用については、国立国会図書館「著作権にかかわる注意事項」を参照してください。
         </p>
-        <p class="mt-3">
+        <p>
           「著作権にかかわる注意事項」<a
             href="https://www.ndl.go.jp/jp/copy/copyright/index.html"
             target="_blank"
@@ -673,13 +674,12 @@ import Page from '../../templates/Page.astro';
             https://www.ndl.go.jp/jp/copy/copyright/index.html
           </a>
         </p>
-        <p class="mt-3">
+        <p>
           なお、令和3年著作権法改正により、国等の周知目的資料その他の著作物の全部の複製物の提供が著作権者の利益を不当に害しないと認められる特別な事情があるものとして政令で定めるものはその全部が対象になります（31条1項1号括弧書き）。
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref8">
-      <p>教科用図書等への掲載（33条）</p>
+    <ListArea id="ref8" title="教科用図書等への掲載（33条）">
       <ul>
         <li>学校教育の目的上、必要と認められる限度で教科書に掲載できる</li>
         <li>
@@ -693,8 +693,7 @@ import Page from '../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref17">
-      <p>試験問題としての複製等（36条）</p>
+    <ListArea id="ref17" title="試験問題としての複製等（36条）">
       <ul>
         <li>
           すでに公表されている著作物を、試験、検定の目的上必要な限度で試験、検定の問題として複製、公衆送信（放送、有線放送は除く）できる<Annotation
@@ -717,8 +716,7 @@ import Page from '../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref3">
-      <p>営利を目的としない上演等（38条）</p>
+    <ListArea id="ref3" title="営利を目的としない上演等（38条）">
       <ul>
         <li>
           営利を目的としない、観客から料金をとらない、出演者に報酬を支払わない場合に、公表された著作物を、公に上演・演奏・上映・口述OK

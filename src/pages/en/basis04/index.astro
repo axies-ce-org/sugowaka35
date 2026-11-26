@@ -5,6 +5,7 @@ import Annotation from '../../../components/Annotation.astro';
 import SpeechBubbles from '../../../components/SpeechBubbles.astro';
 import Bubble from '../../../components/Bubble.astro';
 import ListArea from '../../../components/ListArea.astro';
+import ListGroup from '../../../components/ListGroup.astro';
 import ImgCaption from '../../../components/ImgCaption.astro';
 import Page from '../../../templates/Page.astro';
 ---
@@ -391,25 +392,26 @@ import Page from '../../../templates/Page.astro';
     <h3 id="ref23">Protection Term</h3>
     <p>A copyright does not last forever but has a fixed protection term.</p>
     <ListArea>
-      <p>Copyright</p>
-      <ul>
-        <li>70 years after the author's death from the time of the creation of the copyrighted work (Article 51).</li>
-        <li>
-          For copyrighted works under an unknown name, an unusual name, or a collective name, and cinematographic works,
-          70 years from the time of publication of the copyrighted work (Articles 52(1), 53(1), 54(1)).
-        </li>
-      </ul>
-
-      <p>Neighboring rights</p>
-      <ul>
-        <li>Performances are 70 years from the time of performance (Articles 101(1)(i) and 101(2)(i)).</li>
-        <li>
-          A record is from the time the sound is fixed (recorded) to 70 years after publication (Article 101(2)(ii)).
-        </li>
-        <li>
-          Broadcasting and cable broadcasting is 50 years from the time of broadcast (Article 101(2)(iii) and (iv)).
-        </li>
-      </ul>
+      <ListGroup title="Copyright">
+        <ul>
+          <li>70 years after the author's death from the time of the creation of the copyrighted work (Article 51).</li>
+          <li>
+            For copyrighted works under an unknown name, an unusual name, or a collective name, and cinematographic works,
+            70 years from the time of publication of the copyrighted work (Articles 52(1), 53(1), 54(1)).
+          </li>
+        </ul>
+      </ListGroup>
+      <ListGroup title="Neighboring rights">
+        <ul>
+          <li>Performances are 70 years from the time of performance (Articles 101(1)(i) and 101(2)(i)).</li>
+          <li>
+            A record is from the time the sound is fixed (recorded) to 70 years after publication (Article 101(2)(ii)).
+          </li>
+          <li>
+            Broadcasting and cable broadcasting is 50 years from the time of broadcast (Article 101(2)(iii) and (iv)).
+          </li>
+        </ul>
+      </ListGroup>
     </ListArea>
     <Point isColumn title="Wartime extensions">
       <p>
@@ -712,8 +714,7 @@ import Page from '../../../templates/Page.astro';
       There are many limitations of rights, but the following are a few that may be relevant to you, the reader of this
       material. If any of these apply to you, you may use the material without the permission of the copyright owner.
     </p>
-    <ListArea id="ref18">
-      <p>Reproduction for private use (Article 30)</p>
+    <ListArea id="ref18" title="Reproduction for private use (Article 30)">
       <ul>
         <li>
           It is OK to make your copies only for your use or for use within your home or another similarly limited area.
@@ -781,8 +782,7 @@ import Page from '../../../templates/Page.astro';
         Case].
       </p>
     </Point>
-    <ListArea id="ref37">
-      <p>Use of Incidental Works (Article 30-2)</p>
+    <ListArea id="ref37" title="Use of Incidental Works (Article 30-2)">
       <ul>
         <li>
           It is OK for a copyrighted work to appear as a minor part of an accompanying photograph or video when it is
@@ -792,8 +792,7 @@ import Page from '../../../templates/Page.astro';
         <li>But not if it unreasonably prejudices the interests of the copyright owner.</li>
       </ul>
     </ListArea>
-    <ListArea id="ref34">
-      <p>Reproduction in libraries, etc. (Article 31)</p>
+    <ListArea id="ref34" title="Reproduction in libraries, etc. (Article 31)">
       <ul>
         <li>
           Libraries may reproduce works of library materials as a not-for-profit enterprise in the following cases:
@@ -830,8 +829,7 @@ import Page from '../../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref8">
-      <p>Publication in textbooks, etc. (Article 33)</p>
+    <ListArea id="ref8" title="Publication in textbooks, etc. (Article 33)">
       <ul>
         <li>May be published in textbooks to the extent necessary for school education.</li>
         <li>
@@ -846,8 +844,7 @@ import Page from '../../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref17">
-      <p>Reproduction, etc. as examination questions (Article 36)</p>
+    <ListArea id="ref17" title="Reproduction, etc. as examination questions (Article 36)">
       <ul>
         <li>
           Reproduction and public transmission (excluding broadcasting and cable broadcasting) of works that have
@@ -883,8 +880,7 @@ import Page from '../../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref3">
-      <p>Performances, etc. not for profit (Article 38)</p>
+    <ListArea id="ref3" title="Performances, etc. not for profit (Article 38)">
       <ul>
         <li>
           Public stage performances, musical performances, on-screen presentations, or recitations of a published work
