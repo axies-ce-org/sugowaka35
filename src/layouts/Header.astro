@@ -6,9 +6,17 @@ interface Props extends HTMLAttributes<'a'> {
   isEN?: boolean;
 }
 
-const { img, isEN } = Astro.props;
+const { img } = Astro.props;
 
 const currentSlug = Astro.url.pathname;
+// props の渡し忘れで /en/en/... に飛ばないよう、言語は URL から判定する
+const isEN = currentSlug === '/en' || currentSlug.startsWith('/en/');
+const jaSlug = isEN ? currentSlug.replace(/^\/en/, '') || '/' : currentSlug;
+
+const langLinks = [
+  { label: 'En', rest: 'glish', ariaLabel: 'English', href: '/en' + jaSlug, isCurrent: isEN },
+  { label: 'Ja', rest: 'panese', ariaLabel: 'Japanese', href: jaSlug, isCurrent: !isEN },
+];
 ---
 
 <>
@@ -46,26 +54,27 @@ const currentSlug = Astro.url.pathname;
       <span class="sr-only text-sm md:not-sr-only">{isEN ? 'Search' : 'サイト内検索'}</span>
     </button>
     <div class="flex items-center rounded-2xl bg-white p-1 text-[0.6875rem]/normal font-bold md:text-xs/normal">
-      <a
-        href={isEN ? '' : '/en' + currentSlug}
-        class={twJoin(
-          'block rounded-2xl px-2 uppercase md:py-0.5',
-          isEN ? 'bg-orange-600 text-white' : 'text-gray-600 hover:text-orange-600'
-        )}
-        aria-label="English"
-      >
-        En<span class="sr-only md:not-sr-only md:inline">glish</span>
-      </a>
-      <a
-        href={isEN ? currentSlug.replace('/en', '') : ''}
-        class={twJoin(
-          'block rounded-2xl px-2 uppercase md:py-0.5',
-          isEN ? 'text-gray-600 hover:text-orange-600' : 'bg-orange-600 text-white'
-        )}
-        aria-label="Japanese"
-      >
-        Ja<span class="sr-only md:not-sr-only md:inline">panese</span>
-      </a>
+      {
+        langLinks.map(({ label, rest, ariaLabel, href, isCurrent }) =>
+          isCurrent ? (
+            <span
+              class="block cursor-default rounded-2xl bg-orange-600 px-2 uppercase text-white md:py-0.5"
+              aria-label={ariaLabel}
+              aria-current="page"
+            >
+              {label}<span class="sr-only md:not-sr-only md:inline">{rest}</span>
+            </span>
+          ) : (
+            <a
+              href={href}
+              class="block rounded-2xl px-2 uppercase text-gray-600 hover:text-orange-600 md:py-0.5"
+              aria-label={ariaLabel}
+            >
+              {label}<span class="sr-only md:not-sr-only md:inline">{rest}</span>
+            </a>
+          )
+        )
+      }
     </div>
     <button
       type="button"
