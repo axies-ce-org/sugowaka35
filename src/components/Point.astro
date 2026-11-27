@@ -23,7 +23,7 @@ const label = isColumn ? 'Column' : isMemo ? 'Memo' : word ? 'Word' : 'Point';
       </p>
     )
   }
-  <div class="rounded-2xl bg-stone-100 p-3 md:p-4">
+  <div class="rounded-2xl bg-stone-100 p-3 md:p-4 [&_*]:[overflow-wrap:anywhere]">
     {title && <p class="highlight mb-0.5 text-base/relaxed">{title}</p>}
     {word && <p class="highlight mb-2 border-b border-orange-500 pb-1">{word}</p>}
     <div class="grid gap-2 md:gap-4"><slot /></div>
