@@ -23,7 +23,7 @@ const langLinks = [
   {
     img !== 'none' && (
       <header class="absolute left-0 top-0 z-10 flex h-[3.6875rem] w-[calc(100%-9rem)] items-center px-4 pb-1.5 md:top-1 md:mx-auto md:mt-[2.6875rem] md:h-11 md:px-10 md:pb-0">
-        <a href={isEN ? '/en/' : '/'} class="inline-block max-w-[13.625rem] font-bold md:w-[21.25rem] md:max-w-none">
+        <a href={isEN ? '/en/' : '/'} class="inline-block max-w-[13.625rem] font-bold md:w-[22.91rem] md:max-w-none">
           <img
             src={'/assets/images/logo' + (isEN ? '_en' : '') + '.svg'}
             alt={
@@ -31,7 +31,7 @@ const langLinks = [
                 ? 'A must-read for teachers Understanding Copyright in Classes'
                 : '「先生にぜひ読んでほしい」すごくわかる著作権と授業'
             }
-            width="997"
+            width="1066"
             height="128"
           />
         </a>
@@ -42,7 +42,7 @@ const langLinks = [
     class={twJoin(
       'sticky z-20 ml-auto flex w-fit items-center justify-end gap-1.5',
       'md:max-w-[72.5rem]',
-      img !== 'none' ? 'top-[1.03125rem] md:top-4 md:mt-[2.9375rem]' : 'mt-0'
+      img !== 'none' ? 'top-[1.03125rem] md:top-4 md:mt-[2.9375rem]' : 'mt-0',
     )}
   >
     <button
@@ -62,7 +62,8 @@ const langLinks = [
               aria-label={ariaLabel}
               aria-current="page"
             >
-              {label}<span class="sr-only md:not-sr-only md:inline">{rest}</span>
+              {label}
+              <span class="sr-only md:not-sr-only md:inline">{rest}</span>
             </span>
           ) : (
             <a
@@ -70,9 +71,10 @@ const langLinks = [
               class="block rounded-2xl px-2 uppercase text-gray-600 hover:text-orange-600 md:py-0.5"
               aria-label={ariaLabel}
             >
-              {label}<span class="sr-only md:not-sr-only md:inline">{rest}</span>
+              {label}
+              <span class="sr-only md:not-sr-only md:inline">{rest}</span>
             </a>
-          )
+          ),
         )
       }
     </div>
@@ -84,7 +86,7 @@ const langLinks = [
       <span
         class={twJoin(
           'hamburger flex w-6 flex-col gap-1',
-          '[&_span]:h-px [&_span]:w-full [&_span]:bg-black [&_span]:transition-transform [&_span]:duration-300'
+          '[&_span]:h-px [&_span]:w-full [&_span]:bg-black [&_span]:transition-transform [&_span]:duration-300',
         )}
       >
         <span></span>
