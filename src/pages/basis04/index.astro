@@ -4,6 +4,7 @@ import Point from '../../components/Point.astro';
 import SpeechBubbles from '../../components/SpeechBubbles.astro';
 import Bubble from '../../components/Bubble.astro';
 import ListArea from '../../components/ListArea.astro';
+import ListGroup from '../../components/ListGroup.astro';
 import Annotation from '../../components/Annotation.astro';
 import ImgCaption from '../../components/ImgCaption.astro';
 import Page from '../../templates/Page.astro';
@@ -17,7 +18,7 @@ import Page from '../../templates/Page.astro';
   <Section
     number="04"
     title="著作権とは"
-    description="このsectionでは著作権法で定義する「著作権」には著作者人格権と著作財産権があること、また著作隣接権についても説明します。また、保護期間、ライセンス、権利制限などについても説明します。"
+    description="この Section では著作権法で定義する「著作権」には著作者人格権と著作財産権があること、また著作隣接権についても説明します。また、保護期間、ライセンス、権利制限などについても説明します。"
   >
     <h3 id="ref55">著作権は「勝手に〇〇されない権利」</h3>
     <SpeechBubbles>
@@ -103,7 +104,9 @@ import Page from '../../templates/Page.astro';
         写真をトリミングして使用したり、文章を変えたり……とか？<Annotation num={1} />
       </Bubble>
       <Bubble speaker="隅木" feLevel="2">
-        そうですね。文章は「・（中黒）」を「、（読点）」に変更、読点の削除や改行の省略、「現われ」を「現れ」に、「表われ」を「表れ」に、「決って」を「決まって」にするなどの送り仮名の変更も同一性保持権を侵害する可能性があるので注意が必要です<Annotation num={2} />。
+        そうですね。文章は「・（中黒）」を「、（読点）」に変更、読点の削除や改行の省略、「現われ」を「現れ」に、「表われ」を「表れ」に、「決って」を「決まって」にするなどの送り仮名の変更も同一性保持権を侵害する可能性があるので注意が必要です<Annotation
+          num={2}
+        />。
       </Bubble>
       <Bubble speaker="大院" feLevel="5">
         えー、そんなんおかしかったら直すだろ。学生の論文とかも表記ゆれはよくあるぞ。
@@ -128,9 +131,7 @@ import Page from '../../templates/Page.astro';
         <li>建築物の増築、改築、修繕又は模様替えによる改変</li>
         <li>プログラムのバージョンアップ等の改変</li>
         <li>
-          その他、著作物の性質並びにその利用の目的及び<Annotation
-            word="態様"
-          />に照らしやむを得ないと認められる改変
+          その他、著作物の性質並びにその利用の目的及び<Annotation word="態様" />に照らしやむを得ないと認められる改変
         </li>
       </ol>
     </ListArea>
@@ -180,11 +181,13 @@ import Page from '../../templates/Page.astro';
     <SpeechBubbles>
       <Bubble speaker="小中" feLevel="2">なんだかたくさんのいろいろな権利があるんですね。</Bubble>
       <Bubble speaker="隅木" feLevel="2">
-        そうですね。ちょっと難しそうだと感じる人もいるかもしれません。著作権は「権利の束」と言われることもあります<Annotation num={5} />。まずは、大きく2つの権利があると理解しておくとよいです。
+        そうですね。ちょっと難しそうだと感じる人もいるかもしれません。著作権は「権利の束」と言われることもあります<Annotation
+          num={5}
+        />。まずは、大きく2つの権利があると理解しておくとよいです。
       </Bubble>
       <Bubble speaker="小中" feLevel="1">たった2つでいいんですか！？</Bubble>
       <Bubble speaker="隅木" feLevel="2">
-        2つの権利が基本ですね。<span class="font-bold text-orange-600"
+        2つの権利が基本ですね。<span class="highlight"
           >ひとつは、（1）著作物をコピーする権利。もうひとつは、（2）著作物を公に伝える権利です。</span
         >
       </Bubble>
@@ -206,21 +209,27 @@ import Page from '../../templates/Page.astro';
     </Point>
     <img src="/assets/images/1-4-1.png" alt="" width="1519" height="809" />
     <p id="ref13">
-      「section04
-      著作権とは」で説明したとおり、複製権なら「勝手に複製されない権利」となります。財産権としての著作権は、譲渡したり、相続したりすることが可能です（61条1項）。
+      当 Section
+      の「著作権は『勝手に◯◯されない権利』」で説明したとおり、複製権なら「勝手に複製されない権利」となります。財産権としての著作権は、譲渡したり、相続したりすることが可能です（61条1項）。
     </p>
     <p>
-      例えば、「ズッコケ三人組」シリーズの作者である那須正幹さんは、遺言で全作品の著作権を文学団体に譲渡（遺贈）したと報道されています<Annotation num={6} />。
+      例えば、「ズッコケ三人組」シリーズの作者である那須正幹さんは、遺言で全作品の著作権を文学団体に譲渡（遺贈）したと報道されています<Annotation
+        num={6}
+      />。
     </p>
     <p>
-      「翻案」は、著作権法独特の言い回しかと思いますが、脚色や映画化などにより二次的著作物を作成する行為のことです<Annotation num={7} />。
+      「翻案」は、著作権法独特の言い回しかと思いますが、脚色や映画化などにより二次的著作物を作成する行為のことです<Annotation
+        num={7}
+      />。
     </p>
     <p>
-      「公衆送信権」「送信可能化権」も耳慣れない言葉かもしれません。公衆送信権は、公衆（不特定の者、特定多数の者）に著作物を送信する権利です。例えば、公衆送信のうち、自動公衆送信は、Webサイトに載せて多数の人に閲覧させたり、SNSに投稿して多数の人に見せたりすることなどを指します。送信可能化は、送信したか否かにかかわらず、著作物をサーバ等にアップロードして、自動公衆送信が可能な状態にすることを指します<Annotation num={8} />。
+      「公衆送信権」「送信可能化権」も耳慣れない言葉かもしれません。公衆送信権は、公衆（不特定の者、特定多数の者）に著作物を送信する権利です。例えば、公衆送信のうち、自動公衆送信は、Webサイトに載せて多数の人に閲覧させたり、SNSに投稿して多数の人に見せたりすることなどを指します。送信可能化は、送信したか否かにかかわらず、著作物をサーバ等にアップロードして、自動公衆送信が可能な状態にすることを指します<Annotation
+        num={8}
+      />。
     </p>
     <Point num={6} isMemo id="s4_7">
       <p>
-        全著作権を寄付『ズッコケ三人組』那須正幹さんの児童文学への願い」毎日新聞（2022年10月5日）<a
+        「全著作権を寄付『ズッコケ三人組』那須正幹さんの児童文学への願い」毎日新聞（2022年10月5日）<a
           href="https://mainichi.jp/articles/20221004/k00/00m/040/188000c"
           target="_blank"
           class="block"
@@ -244,7 +253,9 @@ import Page from '../../templates/Page.astro';
         なるほど、すでに公衆送信されてるものをなにかの機械で受信して観せるってことなんですね。
       </Bubble>
       <Bubble speaker="隅木" feLevel="3">
-        ちなみに、放送される著作物について、通常の家庭用受信装置を使用した場合には、営利、有料であっても公の伝達権を侵害していることにはなりません<Annotation num={9} />。
+        ちなみに、放送される著作物について、通常の家庭用受信装置を使用した場合には、営利、有料であっても公の伝達権を侵害していることにはなりません<Annotation
+          num={9}
+        />。
       </Bubble>
       <Bubble speaker="大院" feLevel="1">おれは公の伝達はしてないな。</Bubble>
       <Bubble speaker="隅木" feLevel="2">
@@ -262,9 +273,9 @@ import Page from '../../templates/Page.astro';
       著作物等を「伝達する者」に付与される権利として著作隣接権があります（89条）。著作権と同様に実演、音の固定、放送、有線放送を行った時点で自動的に付与され、登録は不要です（89条5項、101条1項）。
     </p>
     <Point><p>著作隣接権は、著作物の伝達に重要な役割を果たす者を保護する権利</p></Point>
-    <p>著作隣接権者としては、以下のような人たちがいます。</p>
     <p>
-      それぞれどのような権利があるか、文化庁のテキストなどをご参照ください<Annotation num={10} />。
+      著作隣接権者としては、以下のような人たちがいます。<br
+      />それぞれどのような権利があるか、文化庁のテキストなどをご参照ください<Annotation num={10} />。
     </p>
     <ListArea>
       <ul>
@@ -277,11 +288,11 @@ import Page from '../../templates/Page.astro';
     <Point num={10} isMemo id="c4_11">
       <p>
         文化庁テキスト「8. 著作隣接権」<a
-          href="https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/93736501_07.pdf"
+          href="https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/94436101_01.pdf"
           target="_blank"
           class="block"
         >
-          https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/93736501_07.pdf
+          https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/94436101_01.pdf
         </a>
       </p>
     </Point>
@@ -301,21 +312,26 @@ import Page from '../../templates/Page.astro';
     <h3 id="ref23">保護期間</h3>
     <p>著作権は永遠に存続するのではなく、保護される期間が決まっています。</p>
     <ListArea>
-      <p>著作権</p>
-      <ul>
-        <li>著作物の創作時から著作者の死後70年（51条）</li>
-        <li>無名、変名、団体名義の著作物、映画の著作物は、著作物の公表時から70年（52条1項、53条1項、54条1項）</li>
-      </ul>
-
-      <p>著作隣接権</p>
-      <ul>
-        <li>実演は、実演時から70年（101条1項1号、同条2項1号）</li>
-        <li>レコードは、音の固定（録音）時から発行後70年（101条2項2号）</li>
-        <li>放送・有線放送は、放送時から50年（101条2項3号、4号）</li>
-      </ul>
+      <ListGroup title="著作権">
+        <ul>
+          <li>著作物の創作時から著作者の死後70年（51条）</li>
+          <li>
+            無名、変名、団体名義の著作物、映画の著作物は、著作物の公表時から70年<br />（52条1項、53条1項、54条1項）
+          </li>
+        </ul>
+      </ListGroup>
+      <ListGroup title="著作隣接権">
+        <ul>
+          <li>実演は、実演時から70年（101条1項1号、同条2項1号）</li>
+          <li>レコードは、音の固定（録音）時から発行後70年（101条2項2号）</li>
+          <li>放送・有線放送は、放送時から50年（101条2項3号、4号）</li>
+        </ul>
+      </ListGroup>
     </ListArea>
     <Point isColumn title="戦時加算制度">
-      <p>著作権の保護期間については、第二次世界大戦中は著作権が保護されていなかったとして、1941年12月7日（開戦前日）に連合国及び連合国民が日本で著作権を有していたもの、1941年12月8日（日本が参戦した日）から、当該連合国について平和条約が発効した日の前日（例えばアメリカ合衆国であれば1952年4月27日）までに著作権を取得したものに関して保護期間を加算するルールがあります。</p>
+      <p>
+        著作権の保護期間については、第二次世界大戦中は著作権が保護されていなかったとして、1941年12月7日（開戦前日）に連合国及び連合国民が日本で著作権を有していたもの、1941年12月8日（日本が参戦した日）から、当該連合国について平和条約が発効した日の前日（例えばアメリカ合衆国であれば1952年4月27日）までに著作権を取得したものに関して保護期間を加算するルールがあります。
+      </p>
     </Point>
     <SpeechBubbles>
       <Bubble speaker="大院" feLevel="1">
@@ -323,7 +339,9 @@ import Page from '../../templates/Page.astro';
       </Bubble>
       <Bubble speaker="隅木" feLevel="4">そうなんですよね……</Bubble>
       <Bubble speaker="小中" feLevel="2">
-        わたしのおじいちゃんでも亡くなったのは10年前くらいなので、おじいちゃんの著作物があったら、あと60年は保護されるんですね<Annotation num={11} />。わ、わたし生きているかしら……
+        わたしのおじいちゃんでも亡くなったのは10年前くらいなので、おじいちゃんの著作物があったら、あと60年は保護されるんですね<Annotation
+          num={11}
+        />。わ、わたし生きているかしら……
       </Bubble>
       <Bubble speaker="隅木" feLevel="4">
         そう、70年も経つとお孫さんも生きていない可能性があるので、誰が著作権者かわからなくなってしまう場合が増えるかもしれません。
@@ -336,7 +354,8 @@ import Page from '../../templates/Page.astro';
       </Bubble>
       <Bubble speaker="小中" feLevel="4">ちょ、長官に……</Bubble>
       <Bubble speaker="隅木" feLevel="2">
-        もちろん決まった手続があるので、長官に直談判しに行くわけではありませんよ。詳しくは4章で説明します。
+        もちろん決まった手続があるので、長官に直談判しに行くわけではありませんよ。詳しくは Chap. 5（裁定制度の説明は
+        Step4）で説明します。
       </Bubble>
     </SpeechBubbles>
     <Point><p>保護期間は、基本的に著作物の創作時から著作者の死後70年まで</p></Point>
@@ -352,7 +371,9 @@ import Page from '../../templates/Page.astro';
 
     <h3 id="ref26">パブリックドメイン</h3>
     <p>
-      パブリックドメイン（public domain）は、公有という意味です。著作権者の許諾なく、誰でも自由に利用できます<Annotation num={12} />。以下のようなものが該当します。
+      パブリックドメイン（public domain）は、公有という意味です。著作権者の許諾なく、誰でも自由に利用できます<Annotation
+        num={12}
+      />。以下のようなものが該当します。
     </p>
     <ListArea>
       <ul>
@@ -402,9 +423,11 @@ import Page from '../../templates/Page.astro';
     </p>
 
     <h4 id="ref39">利用条件を確認する</h4>
-    <p>最近、いろいろなところでお目にかかるイラストに「いらすとや」さんがあります。</p>
     <p>
-      「いらすとや」さんのホームページにいくと「ご利用について」と書かれているページがあるので、確認してみましょう<Annotation num={13} />。
+      最近、いろいろなところでお目にかかるイラストに「いらすとや」さんがあります。<br
+      />「いらすとや」さんのホームページにいくと「ご利用について」と書かれているページがあるので、確認してみましょう<Annotation
+        num={13}
+      />。
     </p>
     <Point hasNoTag>
       <p>当サイトで配布している素材は規約の範囲内であれば、個人、法人、商用、非商用問わず無料でご利用頂けます。</p>
@@ -419,19 +442,18 @@ import Page from '../../templates/Page.astro';
       このようなイラスト素材や、写真素材を提供するサイトなどは、「利用について」「利用条件」「ライセンス」などの名前のところに、利用条件が書かれていることが多いので、よく確認してから使うようにしましょう。
     </p>
     <p>
-      みなさんがよく利用されているであろう「Googleマップ」もクレジット表記を必須としています<Annotation num={14} />。すでに表示されているクレジット表記を消して利用することは、契約違反や権利侵害となる可能性がありますので、注意しましょう。
+      みなさんがよく利用されているであろう「Googleマップ」もクレジット表記を必須としています<Annotation
+        num={14}
+      />。すでに表示されているクレジット表記を消して利用することは、契約違反や権利侵害となる可能性がありますので、注意しましょう。
     </p>
     <Point isMemo num={13} id="c4_16">
+      <p class="font-semibold">いらすとや</p>
       <p>
-        いらすとや<br />「ご利用について」<a
-          href="https://www.irasutoya.com/p/terms.html"
-          target="_blank"
-          class="block"
-        >
+        「ご利用について」<a href="https://www.irasutoya.com/p/terms.html" target="_blank" class="block">
           https://www.irasutoya.com/p/terms.html
         </a>
       </p>
-      <p class="mt-3">
+      <p>
         「よくあるご質問」<a href="https://www.irasutoya.com/p/faq.html" target="_blank" class="block">
           https://www.irasutoya.com/p/faq.html
         </a>
@@ -439,12 +461,13 @@ import Page from '../../templates/Page.astro';
     </Point>
     <Point isMemo num={14} id="c4_17">
       <p>
-        Googleマップ<br />「一般的なガイドライン」<a
-          href="https://www.google.com/intl/ja/permissions/geoguidelines/"
+        Google Maps, Google Earth, and Street View「General guidelines」
+        <a
+          href="https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
           target="_blank"
           class="block"
         >
-          https://www.google.com/intl/ja/permissions/geoguidelines/
+          https://about.google/brand-resource-center/products-and-services/geo-guidelines/
         </a>
       </p>
     </Point>
@@ -506,7 +529,9 @@ import Page from '../../templates/Page.astro';
       例えば、CC-BY-ND-NCの場合は、「クレジット表示、改変禁止、非営利」であれば、利用できることになります。全部で6通りの方法があります。
     </p>
     <p>
-      CC0もあり、これは権利の放棄を表明しているものです。CC0がついている著作物は自由に利用することができます<Annotation num={15} />。
+      CC0もあり、これは権利の放棄を表明しているものです。CC0がついている著作物は自由に利用することができます<Annotation
+        num={15}
+      />。
     </p>
     <p>
       詳しくはクリエイティブ・コモンズのサイト<Annotation num={16} />をご参照ください<Annotation num={17} />。
@@ -553,17 +578,18 @@ import Page from '../../templates/Page.astro';
 
     <h3 id="ref12">権利制限</h3>
     <p>
-      「section01
+      「Section 01
       著作権法とは」で説明したように、著作権法は、著作者の権利の保護だけではなく、著作物の「公正な利用」も考えて、文化を発展させることを目的としています。
     </p>
     <p>
-      著作権法は、この「公正な利用」を促進するために著作権者の許可なく著作物を利用できる場面を規定していて、これらを「権利制限規定」と呼んでいます<Annotation num={18} />。著作権者の権利を制限して、公正な利用の範囲を定める条文になります。
+      著作権法は、この「公正な利用」を促進するために著作権者の許可なく著作物を利用できる場面を規定していて、これらを「権利制限規定」と呼んでいます<Annotation
+        num={18}
+      />。著作権者の権利を制限して、公正な利用の範囲を定める条文になります。
     </p>
     <p>
       権利制限規定はたくさんありますが、本ウェブサイトを読んでくださってるみなさんに関係ありそうな規定をいくつか以下にあげます。これらにあてはまる場合には、著作権者の許諾がなくても利用できます。
     </p>
-    <ListArea id="ref18">
-      <p>私的使用のための複製（30条）</p>
+    <ListArea id="ref18" title="私的使用のための複製（30条）">
       <ul>
         <li>自分や家庭内その他これに準ずる限られた範囲内で使うためだけに自分で複製するのはOK</li>
         <li>映画館などでの映画の盗撮は、自分しか観ないとしてもNG（映画盗撮防止法4条1項）</li>
@@ -584,15 +610,21 @@ import Page from '../../templates/Page.astro';
       </Bubble>
       <Bubble speaker="大院" feLevel="4">職員会議で新聞記事のコピーを配ったりするのは？</Bubble>
       <Bubble speaker="隅木" feLevel="3">
-        その会議は、業務目的なので私的とは言えないですよね。私的使用のための複製にはあたりません<Annotation num={19} />。
+        その会議は、業務目的なので私的とは言えないですよね。私的使用のための複製にはあたりません<Annotation
+          num={19}
+        />。
       </Bubble>
       <Bubble speaker="小中" feLevel="2">町内会だったらどうですか？</Bubble>
       <Bubble speaker="隅木" feLevel="2">
-        それも「家庭内」や「これに準ずる限られた範囲内」とは言いづらい集まりなので、あてはまらないですね<Annotation num={20} />。
+        それも「家庭内」や「これに準ずる限られた範囲内」とは言いづらい集まりなので、あてはまらないですね<Annotation
+          num={20}
+        />。
       </Bubble>
       <Bubble speaker="大院" feLevel="4">そういや自炊代行業者問題とかあったな……</Bubble>
       <Bubble speaker="隅木" feLevel="3">
-        あの事例では、購入した紙の本を電子化したい人が業者に依頼してスキャンさせていたのですが、その複製物を使用したい人が自分で複製しなければ30条にはあてはまらない、ということでした<Annotation num={21} />。
+        あの事例では、購入した紙の本を電子化したい人が業者に依頼してスキャンさせていたのですが、その複製物を使用したい人が自分で複製しなければ30条にはあてはまらない、ということでした<Annotation
+          num={21}
+        />。
       </Bubble>
       <Bubble speaker="小中" feLevel="2">私的複製と言ってもあまり広く複製していいわけじゃないのですね……</Bubble>
     </SpeechBubbles>
@@ -607,16 +639,14 @@ import Page from '../../templates/Page.astro';
     <Point isMemo num={21} id="s4_23">
       <p>知財高判平成26年10月22日判時2246号92頁〔自炊代行事件〕</p>
     </Point>
-    <ListArea id="ref37">
-      <p>付随対象著作物の利用（30条の2）</p>
+    <ListArea id="ref37" title="付随対象著作物の利用（30条の2）">
       <ul>
         <li>写真や動画を撮った時に付随して著作物が軽微な構成部分として写ってしまうのはOK</li>
         <li>付随して写ってしまった写真や動画を正当な範囲内で公衆送信OK</li>
-        <li>でも著作権者の権利を不当に害する場合はNG</li>
+        <li>でも著作権者の利益を不当に害する場合はNG</li>
       </ul>
     </ListArea>
-    <ListArea id="ref34">
-      <p>図書館等における複製（31条）</p>
+    <ListArea id="ref34" title="図書館等における複製（31条）">
       <ul>
         <li>
           図書館は、営利を目的としない事業として、次の場合に図書館資料の著作物を複製できる
@@ -634,7 +664,7 @@ import Page from '../../templates/Page.astro';
         <p>
           「一部分」については原則として著作物の「半分まで」と解されています。国立国会図書館の運用については、国立国会図書館「著作権にかかわる注意事項」を参照してください。
         </p>
-        <p class="mt-3">
+        <p>
           「著作権にかかわる注意事項」<a
             href="https://www.ndl.go.jp/jp/copy/copyright/index.html"
             target="_blank"
@@ -643,13 +673,12 @@ import Page from '../../templates/Page.astro';
             https://www.ndl.go.jp/jp/copy/copyright/index.html
           </a>
         </p>
-        <p class="mt-3">
+        <p>
           なお、令和3年著作権法改正により、国等の周知目的資料その他の著作物の全部の複製物の提供が著作権者の利益を不当に害しないと認められる特別な事情があるものとして政令で定めるものはその全部が対象になります（31条1項1号括弧書き）。
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref8">
-      <p>教科用図書等への掲載（33条）</p>
+    <ListArea id="ref8" title="教科用図書等への掲載（33条）">
       <ul>
         <li>学校教育の目的上、必要と認められる限度で教科書に掲載できる</li>
         <li>
@@ -663,11 +692,12 @@ import Page from '../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref17">
-      <p>試験問題としての複製等（36条）</p>
+    <ListArea id="ref17" title="試験問題としての複製等（36条）">
       <ul>
         <li>
-          すでに公表されている著作物を、試験、検定の目的上必要な限度で試験、検定の問題として複製、公衆送信（放送、有線放送は除く）できる<Annotation num={24} /><Annotation num={25} />
+          すでに公表されている著作物を、試験、検定の目的上必要な限度で試験、検定の問題として複製、公衆送信（放送、有線放送は除く）できる<Annotation
+            num={24}
+          /><Annotation num={25} />
         </li>
         <li>オンライン形式でする試験の場合もOK</li>
         <li>ただし、著作権者の利益を不当に害することとなる場合はNG</li>
@@ -685,8 +715,7 @@ import Page from '../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref3">
-      <p>営利を目的としない上演等（38条）</p>
+    <ListArea id="ref3" title="営利を目的としない上演等（38条）">
       <ul>
         <li>
           営利を目的としない、観客から料金をとらない、出演者に報酬を支払わない場合に、公表された著作物を、公に上演・演奏・上映・口述OK
@@ -696,7 +725,7 @@ import Page from '../../templates/Page.astro';
     </ListArea>
     <Point><p>権利制限は、著作者の権利を制限することで、公正な利用を促進しようとするもの。</p></Point>
     <img src="/assets/images/1-4-5.png" alt="" width="1543" height="732" />
-    <p>以下の2つは、特に授業でよく使う権利制限規定なので、2章で詳しく説明します。</p>
+    <p>以下の2つは、特に授業でよく使う権利制限規定なので、Chap. 2 で詳しく説明します。</p>
     <ListArea>
       <ul>
         <li>引用（32条1項）</li>
@@ -706,7 +735,7 @@ import Page from '../../templates/Page.astro';
 
     <h3 id="ref21">罰則規定</h3>
     <p>
-      いろいろと守っていただきたいことを説明してきましたが、それらを破って故意に著作権侵害をしたとして、刑事裁判で「それは罪です！」となった場合には、10年以下の懲役もしくは1千万円以下の罰金、またはその両方（119条1項）が刑事罰として定められています。
+      いろいろと守っていただきたいことを説明してきましたが、それらを破って故意に著作権侵害をしたとして、刑事裁判で「それは罪です！」となった場合には、10年以下の拘禁刑もしくは1千万円以下の罰金、またはその両方（119条1項）が刑事罰として定められています。
     </p>
     <SpeechBubbles>
       <Bubble speaker="小中" feLevel="2">やっぱり法律破ったら犯罪なんですね……</Bubble>

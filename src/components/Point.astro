@@ -5,24 +5,27 @@ type Props = {
   id?: string;
   word?: string;
   num?: number;
-  isColumn?: boolean
-  isMemo?: boolean
+  isColumn?: boolean;
+  isMemo?: boolean;
 };
 
 const { hasNoTag, title, id, word, num, isColumn, isMemo } = Astro.props;
+
+const label = isColumn ? 'Column' : isMemo ? 'Memo' : word ? 'Word' : 'Point';
 ---
 
 <div id={id} class="point">
   {
-    hasNoTag ? undefined  : (
-      <p class="ml-3 inline-block rounded-t-lg bg-orange-600 px-4 py-0.5 text-sm/normal font-medium uppercase text-white md:ml-4 md:px-4 md:py-1 md:text-base">
-        {isColumn ? 'Column' : (isMemo ? 'Memo' : (word ? 'Word' : 'Point'))}{num && <> ＊{num}</>}
+    !hasNoTag && (
+      <p class="ml-3 inline-block rounded-t-lg bg-orange-600 px-4 py-0.5 text-sm/normal font-medium uppercase text-white md:ml-4 md:py-1 md:text-base">
+        {label}
+        {num && <> ＊{num}</>}
       </p>
     )
   }
-  <div class="rounded-2xl bg-stone-100 p-3 md:p-4">
-    {title && <p class='mb-0.5 text-base/relaxed font-bold text-orange-600'>{title}</p>}
-    {word && <p class='mb-2 border-b border-orange-500 pb-1 font-bold text-orange-600'>{word}</p>}
-    <slot />
+  <div class="rounded-2xl bg-stone-100 p-3 md:p-4 [&_*]:[overflow-wrap:anywhere]">
+    {title && <p class="highlight mb-0.5 text-base/relaxed">{title}</p>}
+    {word && <p class="highlight mb-2 border-b border-orange-500 pb-1">{word}</p>}
+    <div class="grid gap-2 md:gap-4"><slot /></div>
   </div>
 </div>

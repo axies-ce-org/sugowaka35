@@ -6,7 +6,7 @@ import questions from '../../contents/questions';
 ---
 
 <Page
-  chapterNum={5}
+  chapterNum={6}
   title="著作権クイズ"
   description="当ウェブサイトは、主に教育機関で授業をされている先生を対象に著作権について説明しています。このページでは、著作権についてのクイズを提供します。"
   isSeparated
@@ -76,7 +76,7 @@ import questions from '../../contents/questions';
                 } else if (type === 'note') {
                   return (
                     <div class="mt-4 rounded-2xl bg-stone-100 p-4 text-stone-700">
-                      <h4 class="mb-2.5 font-bold text-orange-600">{heading}</h4>
+                      <h4 class="highlight mb-2.5">{heading}</h4>
                       {paragraphs.map((paragraph) => (
                         <p class="text-[0.9375rem] lg:text-base [&+p]:mt-2">{paragraph}</p>
                       ))}

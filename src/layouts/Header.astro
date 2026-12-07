@@ -6,16 +6,24 @@ interface Props extends HTMLAttributes<'a'> {
   isEN?: boolean;
 }
 
-const { img, isEN } = Astro.props;
+const { img } = Astro.props;
 
 const currentSlug = Astro.url.pathname;
+// props の渡し忘れで /en/en/... に飛ばないよう、言語は URL から判定する
+const isEN = currentSlug === '/en' || currentSlug.startsWith('/en/');
+const jaSlug = isEN ? currentSlug.replace(/^\/en/, '') || '/' : currentSlug;
+
+const langLinks = [
+  { label: 'En', rest: 'glish', ariaLabel: 'English', href: '/en' + jaSlug, isCurrent: isEN },
+  { label: 'Ja', rest: 'panese', ariaLabel: 'Japanese', href: jaSlug, isCurrent: !isEN },
+];
 ---
 
 <>
   {
     img !== 'none' && (
       <header class="absolute left-0 top-0 z-10 flex h-[3.6875rem] w-[calc(100%-9rem)] items-center px-4 pb-1.5 md:top-1 md:mx-auto md:mt-[2.6875rem] md:h-11 md:px-10 md:pb-0">
-        <a href={isEN ? '/en/' : '/'} class="inline-block max-w-[13.625rem] font-bold md:w-[21.25rem] md:max-w-none">
+        <a href={isEN ? '/en/' : '/'} class="inline-block max-w-[13.625rem] font-bold md:w-[22.91rem] md:max-w-none">
           <img
             src={'/assets/images/logo' + (isEN ? '_en' : '') + '.svg'}
             alt={
@@ -23,7 +31,7 @@ const currentSlug = Astro.url.pathname;
                 ? 'A must-read for teachers Understanding Copyright in Classes'
                 : '「先生にぜひ読んでほしい」すごくわかる著作権と授業'
             }
-            width="997"
+            width="1066"
             height="128"
           />
         </a>
@@ -34,7 +42,7 @@ const currentSlug = Astro.url.pathname;
     class={twJoin(
       'sticky z-20 ml-auto flex w-fit items-center justify-end gap-1.5',
       'md:max-w-[72.5rem]',
-      img !== 'none' ? 'top-[1.03125rem] md:top-4 md:mt-[2.9375rem]' : 'mt-0'
+      img !== 'none' ? 'top-[1.03125rem] md:top-4 md:mt-[2.9375rem]' : 'mt-0',
     )}
   >
     <button
@@ -46,26 +54,29 @@ const currentSlug = Astro.url.pathname;
       <span class="sr-only text-sm md:not-sr-only">{isEN ? 'Search' : 'サイト内検索'}</span>
     </button>
     <div class="flex items-center rounded-2xl bg-white p-1 text-[0.6875rem]/normal font-bold md:text-xs/normal">
-      <a
-        href={isEN ? '' : '/en' + currentSlug}
-        class={twJoin(
-          'block rounded-2xl px-2 uppercase md:py-0.5',
-          isEN ? 'bg-orange-600 text-white' : 'text-gray-600 hover:text-orange-600'
-        )}
-        aria-label="English"
-      >
-        En<span class="sr-only md:not-sr-only md:inline">glish</span>
-      </a>
-      <a
-        href={isEN ? currentSlug.replace('/en', '') : ''}
-        class={twJoin(
-          'block rounded-2xl px-2 uppercase md:py-0.5',
-          isEN ? 'text-gray-600 hover:text-orange-600' : 'bg-orange-600 text-white'
-        )}
-        aria-label="Japanese"
-      >
-        Ja<span class="sr-only md:not-sr-only md:inline">panese</span>
-      </a>
+      {
+        langLinks.map(({ label, rest, ariaLabel, href, isCurrent }) =>
+          isCurrent ? (
+            <span
+              class="block cursor-default rounded-2xl bg-orange-600 px-2 uppercase text-white md:py-0.5"
+              aria-label={ariaLabel}
+              aria-current="page"
+            >
+              {label}
+              <span class="sr-only md:not-sr-only md:inline">{rest}</span>
+            </span>
+          ) : (
+            <a
+              href={href}
+              class="block rounded-2xl px-2 uppercase text-gray-600 hover:text-orange-600 md:py-0.5"
+              aria-label={ariaLabel}
+            >
+              {label}
+              <span class="sr-only md:not-sr-only md:inline">{rest}</span>
+            </a>
+          ),
+        )
+      }
     </div>
     <button
       type="button"
@@ -75,7 +86,7 @@ const currentSlug = Astro.url.pathname;
       <span
         class={twJoin(
           'hamburger flex w-6 flex-col gap-1',
-          '[&_span]:h-px [&_span]:w-full [&_span]:bg-black [&_span]:transition-transform [&_span]:duration-300'
+          '[&_span]:h-px [&_span]:w-full [&_span]:bg-black [&_span]:transition-transform [&_span]:duration-300',
         )}
       >
         <span></span>

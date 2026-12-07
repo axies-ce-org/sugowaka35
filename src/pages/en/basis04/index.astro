@@ -5,6 +5,7 @@ import Annotation from '../../../components/Annotation.astro';
 import SpeechBubbles from '../../../components/SpeechBubbles.astro';
 import Bubble from '../../../components/Bubble.astro';
 import ListArea from '../../../components/ListArea.astro';
+import ListGroup from '../../../components/ListGroup.astro';
 import ImgCaption from '../../../components/ImgCaption.astro';
 import Page from '../../../templates/Page.astro';
 ---
@@ -180,7 +181,9 @@ import Page from '../../../templates/Page.astro';
     </p>
     <Point id="ref33-1">
       <p>
-        There are three moral rights: (a) the publication right, (b) the attribution right, and (c) the integrity right!<Annotation num={3} />
+        There are three moral rights: (a) the publication right, (b) the attribution right, and (c) the integrity right!<Annotation
+          num={3}
+        />
       </p>
     </Point>
     <Point isMemo id="s4_4" num={3}>
@@ -221,11 +224,13 @@ import Page from '../../../templates/Page.astro';
     <SpeechBubbles>
       <Bubble speaker="Konaka" feLevel="2">There are a lot of different rights.</Bubble>
       <Bubble speaker="Sumiki" feLevel="2">
-        Yes. Some people may find it a little difficult. Copyright is sometimes called a "bundle of rights"<Annotation num={5} />. First of all, it is good to understand that there are two major rights.
+        Yes. Some people may find it a little difficult. Copyright is sometimes called a "bundle of rights"<Annotation
+          num={5}
+        />. First of all, it is good to understand that there are two major rights.
       </Bubble>
       <Bubble speaker="Konaka" feLevel="1">Only two!</Bubble>
       <Bubble speaker="Sumiki" feLevel="2">
-        There are two fundamental rights. <span class="font-bold text-orange-600"
+        There are two fundamental rights. <span class="highlight"
           >The first is (1) the right to copy copyrighted works. The other is (2) the right to communicate the
           copyrighted work to the public.</span
         >
@@ -260,7 +265,9 @@ import Page from '../../../templates/Page.astro';
     </p>
     <p>
       For example, Masamoto Nasu, author of the <span class="italic">Zukkoke Sannin-Gumi (The funny trio)</span> series,
-      reportedly transferred (bequeathed) the copyrights of all his works to a literary organization in his will<Annotation num={6} />.
+      reportedly transferred (bequeathed) the copyrights of all his works to a literary organization in his will<Annotation
+        num={6}
+      />.
     </p>
     <p>
       "Adaptation" is a term unique to the Copyright Act, but it means the act of creating a derivative work by adapting
@@ -332,10 +339,14 @@ import Page from '../../../templates/Page.astro';
       are automatically granted upon performance, sound fixation, broadcasting, or wire broadcasting, and do not require
       any registration (Articles 89(5) and 101(1)).
     </p>
-    <Point><p>Neighboring rights protect those who play an important role in the conveyance of copyrighted works.</p></Point>
+    <Point>
+      <p>Neighboring rights protect those who play an important role in the conveyance of copyrighted works.</p>
+    </Point>
     <p>The following are the owners of neighboring rights.</p>
     <p>
-      Please see the texts of CRIC and other sources to find out what rights you have for each of them<Annotation num={10} />.
+      Please see the texts of CRIC and other sources to find out what rights you have for each of them<Annotation
+        num={10}
+      />.
     </p>
     <ListArea>
       <ul>
@@ -381,39 +392,41 @@ import Page from '../../../templates/Page.astro';
     <h3 id="ref23">Protection Term</h3>
     <p>A copyright does not last forever but has a fixed protection term.</p>
     <ListArea>
-      <p>Copyright</p>
-      <ul>
-        <li>70 years after the author's death from the time of the creation of the copyrighted work (Article 51).</li>
-        <li>
-          For copyrighted works under an unknown name, an unusual name, or a collective name, and cinematographic works,
-          70 years from the time of publication of the copyrighted work (Articles 52(1), 53(1), 54(1)).
-        </li>
-      </ul>
-
-      <p>Neighboring rights</p>
-      <ul>
-        <li>Performances are 70 years from the time of performance (Articles 101(1)(i) and 101(2)(i)).</li>
-        <li>
-          A record is from the time the sound is fixed (recorded) to 70 years after publication (Article 101(2)(ii)).
-        </li>
-        <li>
-          Broadcasting and cable broadcasting is 50 years from the time of broadcast (Article 101(2)(iii) and (iv)).
-        </li>
-      </ul>
+      <ListGroup title="Copyright">
+        <ul>
+          <li>70 years after the author's death from the time of the creation of the copyrighted work (Article 51).</li>
+          <li>
+            For copyrighted works under an unknown name, an unusual name, or a collective name, and cinematographic
+            works, 70 years from the time of publication of the copyrighted work (Articles 52(1), 53(1), 54(1)).
+          </li>
+        </ul>
+      </ListGroup>
+      <ListGroup title="Neighboring rights">
+        <ul>
+          <li>Performances are 70 years from the time of performance (Articles 101(1)(i) and 101(2)(i)).</li>
+          <li>
+            A record is from the time the sound is fixed (recorded) to 70 years after publication (Article 101(2)(ii)).
+          </li>
+          <li>
+            Broadcasting and cable broadcasting is 50 years from the time of broadcast (Article 101(2)(iii) and (iv)).
+          </li>
+        </ul>
+      </ListGroup>
     </ListArea>
     <Point isColumn title="Wartime extensions">
       <p>
         As for the copyright protection term, the rules add the protection term for copyrights that were not protected
-        during World War II, and for which the Allied nations and Allied nationals had copyrighted in Japan on December 7,
-        1941 (the day before the war began), and for which copyrights were acquired from December 8, 1941 (the day Japan
-        entered the war) to the day before the date the peace treaty came into effect for the Allied nations concerned
-        (e.g., April 27, 1952, for the United States). For example, in the case of the United States, the copyright was
-        acquired on April 27, 1952).
+        during World War II, and for which the Allied nations and Allied nationals had copyrighted in Japan on December
+        7, 1941 (the day before the war began), and for which copyrights were acquired from December 8, 1941 (the day
+        Japan entered the war) to the day before the date the peace treaty came into effect for the Allied nations
+        concerned (e.g., April 27, 1952, for the United States). For example, in the case of the United States, the
+        copyright was acquired on April 27, 1952).
       </p>
     </Point>
     <SpeechBubbles>
       <Bubble speaker="Daiin" feLevel="1">
-        Oh, I know this one ... the protection term used to be 50 years and now with the <Annotation word="TPP" /> it's 70!
+        Oh, I know this one ... the protection term used to be 50 years and now with the <Annotation word="TPP" /> it's
+        70!
       </Bubble>
       <Bubble speaker="Sumiki" feLevel="4">That's right ...</Bubble>
       <Bubble speaker="Konaka" feLevel="2">
@@ -432,7 +445,7 @@ import Page from '../../../templates/Page.astro';
       <Bubble speaker="Konaka" feLevel="4">Wait, the Commissioner of Cultural Affairs ...</Bubble>
       <Bubble speaker="Sumiki" feLevel="2">
         Of course, there is a procedure, so we're not going to go directly to the Commissioner. I will explain this in
-        detail in Chapter 4.
+        detail in Chapter 5.
       </Bubble>
     </SpeechBubbles>
     <Point>
@@ -544,8 +557,8 @@ import Page from '../../../templates/Page.astro';
       in them such as "About Use," "Terms of Use," and "License," so be sure to check them carefully before using them.
     </p>
     <p>
-      Google Maps, which you may be familiar with, also requires credit<Annotation num={14} />. Please be aware
-      that removing the credit already displayed may constitute a breach of contract or an infringement of rights.
+      Google Maps, which you may be familiar with, also requires credit<Annotation num={14} />. Please be aware that
+      removing the credit already displayed may constitute a breach of contract or an infringement of rights.
     </p>
     <Point isMemo id="c4_16" num={13}>
       <p>
@@ -553,7 +566,7 @@ import Page from '../../../templates/Page.astro';
           https://www.irasutoya.com/p/terms.html
         </a>
       </p>
-      <p class="mt-3">
+      <p>
         Frequently Asked Questions:<a href="https://www.irasutoya.com/p/faq.html" target="_blank" class="block">
           https://www.irasutoya.com/p/faq.html
         </a>
@@ -634,7 +647,9 @@ import Page from '../../../templates/Page.astro';
       non-commercial". There are a total of six types.
     </p>
     <p>
-      There is also CC0, which indicates a waiver of rights. Works marked with CC0 are free to use<Annotation num={15} />.
+      There is also CC0, which indicates a waiver of rights. Works marked with CC0 are free to use<Annotation
+        num={15}
+      />.
     </p>
     <p>
       For more information, please visit the Creative Commons website<Annotation num={16} /><Annotation num={17} />.
@@ -691,14 +706,15 @@ import Page from '../../../templates/Page.astro';
     </p>
     <p>
       To promote "fair exploitation", the Copyright Act stipulates situations in which copyrighted works may be used
-      without the permission of the copyright owner, and these are called "limitations of rights"<Annotation num={18} />. These provisions limit the rights of copyright owners and define the scope of fair exploitation.
+      without the permission of the copyright owner, and these are called "limitations of rights"<Annotation
+        num={18}
+      />. These provisions limit the rights of copyright owners and define the scope of fair exploitation.
     </p>
     <p>
       There are many limitations of rights, but the following are a few that may be relevant to you, the reader of this
       material. If any of these apply to you, you may use the material without the permission of the copyright owner.
     </p>
-    <ListArea id="ref18">
-      <p>Reproduction for private use (Article 30)</p>
+    <ListArea id="ref18" title="Reproduction for private use (Article 30)">
       <ul>
         <li>
           It is OK to make your copies only for your use or for use within your home or another similarly limited area.
@@ -732,7 +748,9 @@ import Page from '../../../templates/Page.astro';
         What about handing out copies of newspaper articles at staff meetings?
       </Bubble>
       <Bubble speaker="Sumiki" feLevel="3">
-        Such a meeting is for business purposes, so it is not private. It is not a reproduction for private use<Annotation num={19} />.
+        Such a meeting is for business purposes, so it is not private. It is not a reproduction for private use<Annotation
+          num={19}
+        />.
       </Bubble>
       <Bubble speaker="Konaka" feLevel="2">What if it was a neighborhood association?</Bubble>
       <Bubble speaker="Sumiki" feLevel="2">
@@ -742,7 +760,9 @@ import Page from '../../../templates/Page.astro';
       <Bubble speaker="Daiin" feLevel="4">Well, there was a book scan service case or something like that ...</Bubble>
       <Bubble speaker="Sumiki" feLevel="3">
         In that case, a person who wanted to digitize a purchased paper book hired a service provider to scan it, but
-        the person who wanted to use the copy had to make the copy themselves to be covered by Article 30<Annotation num={21} />.
+        the person who wanted to use the copy had to make the copy themselves to be covered by Article 30<Annotation
+          num={21}
+        />.
       </Bubble>
       <Bubble speaker="Konaka" feLevel="2">Private reproduction does not mean you can reproduce too widely ...</Bubble>
     </SpeechBubbles>
@@ -752,8 +772,8 @@ import Page from '../../../templates/Page.astro';
     <Point isMemo id="s4_22" num={20}>
       <p>
         Tokyo District Court, November 8, 2022 (2022 (wa) 2229) held that "for the scope of use of a work to be
-        considered 'within the limited scope of other similar uses', it is necessary to have at least a close and
-        closed relationship to the extent that it is equivalent to a family".
+        considered 'within the limited scope of other similar uses', it is necessary to have at least a close and closed
+        relationship to the extent that it is equivalent to a family".
       </p>
     </Point>
     <Point isMemo id="s4_23" num={21}>
@@ -762,8 +782,7 @@ import Page from '../../../templates/Page.astro';
         Case].
       </p>
     </Point>
-    <ListArea id="ref37">
-      <p>Use of Incidental Works (Article 30-2)</p>
+    <ListArea id="ref37" title="Use of Incidental Works (Article 30-2)">
       <ul>
         <li>
           It is OK for a copyrighted work to appear as a minor part of an accompanying photograph or video when it is
@@ -773,15 +792,14 @@ import Page from '../../../templates/Page.astro';
         <li>But not if it unreasonably prejudices the interests of the copyright owner.</li>
       </ul>
     </ListArea>
-    <ListArea id="ref34">
-      <p>Reproduction in libraries, etc. (Article 31)</p>
+    <ListArea id="ref34" title="Reproduction in libraries, etc. (Article 31)">
       <ul>
         <li>
           Libraries may reproduce works of library materials as a not-for-profit enterprise in the following cases:
           <ul>
             <li>
-              When one copy of a part of a published work<Annotation num={22} /> is provided per person upon
-              request of the user.
+              When one copy of a part of a published work<Annotation num={22} /> is provided per person upon request of
+              the user.
             </li>
             <li>When necessary for the preservation of library materials.</li>
             <li>When providing copies of out-of-print materials at the request of other libraries, etc.</li>
@@ -791,9 +809,10 @@ import Page from '../../../templates/Page.astro';
       <Point isMemo id="c4_23" num={22}>
         <p>
           As a general rule, "a portion" is understood to mean "up to half" of a work. For the operation of the National
-          Diet Library, please visit <span class="italic">Information about Copyright</span> of the National Diet Library.
+          Diet Library, please visit <span class="italic">Information about Copyright</span> of the National Diet
+          Library.
         </p>
-        <p class="mt-3">
+        <p>
           Information about Copyright:<a
             href="https://www.ndl.go.jp/en/copy/copyright/index.html"
             target="_blank"
@@ -802,7 +821,7 @@ import Page from '../../../templates/Page.astro';
             https://www.ndl.go.jp/en/copy/copyright/index.html
           </a>
         </p>
-        <p class="mt-3">
+        <p>
           In addition, under the 2021 amendment to the Copyright Act, the provision of copies of materials for publicity
           by the state, etc., and other works specified by Cabinet Order as having special circumstances in which the
           provision of copies of the entire work is deemed not to unreasonably prejudice the interests of the copyright
@@ -810,8 +829,7 @@ import Page from '../../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref8">
-      <p>Publication in textbooks, etc. (Article 33)</p>
+    <ListArea id="ref8" title="Publication in textbooks, etc. (Article 33)">
       <ul>
         <li>May be published in textbooks to the extent necessary for school education.</li>
         <li>
@@ -826,12 +844,13 @@ import Page from '../../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref17">
-      <p>Reproduction, etc. as examination questions (Article 36)</p>
+    <ListArea id="ref17" title="Reproduction, etc. as examination questions (Article 36)">
       <ul>
         <li>
           Reproduction and public transmission (excluding broadcasting and cable broadcasting) of works that have
-          already been published as examination or examination questions to the extent necessary for the examination<Annotation num={24} /><Annotation num={25} />.
+          already been published as examination or examination questions to the extent necessary for the examination<Annotation
+            num={24}
+          /><Annotation num={25} />.
         </li>
         <li>OK for examinations done in an online format.</li>
         <li>However, if it would unreasonably prejudice the interests of the copyright owner, it is not acceptable.</li>
@@ -861,8 +880,7 @@ import Page from '../../../templates/Page.astro';
         </p>
       </Point>
     </ListArea>
-    <ListArea id="ref3">
-      <p>Performances, etc. not for profit (Article 38)</p>
+    <ListArea id="ref3" title="Performances, etc. not for profit (Article 38)">
       <ul>
         <li>
           Public stage performances, musical performances, on-screen presentations, or recitations of a published work

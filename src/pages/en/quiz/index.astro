@@ -6,10 +6,11 @@ import questions_en from '../../../contents/questions_en';
 ---
 
 <Page
-  chapterNum={5}
+  chapterNum={6}
   title="Quiz"
   description="This material provides explanations about copyright primarily for teachers teaching at educational institutions. This page offers a quiz about copyright."
-  isEN isSeparated
+  isEN
+  isSeparated
 >
   <div class="js-container mx-auto grid max-w-[47.5rem] gap-10">
     {
@@ -76,7 +77,7 @@ import questions_en from '../../../contents/questions_en';
                 } else if (type === 'note') {
                   return (
                     <div class="mt-4 rounded-2xl bg-stone-100 p-4 text-stone-700">
-                      <h4 class="mb-2.5 font-bold text-orange-600">{heading}</h4>
+                      <h4 class="highlight mb-2.5">{heading}</h4>
                       {paragraphs.map((paragraph) => (
                         <p class="text-[0.9375rem] lg:text-base [&+p]:mt-2">{paragraph}</p>
                       ))}

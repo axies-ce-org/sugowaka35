@@ -1,0 +1,12 @@
+---
+type Props = {
+  title?: string;
+};
+
+const { title } = Astro.props;
+---
+
+<div class="grid gap-2 md:gap-3">
+  {title && <p class="font-semibold">{title}</p>}
+  <slot />
+</div>
